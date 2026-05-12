@@ -11,7 +11,7 @@ I bridge the gap between **Web2 infrastructure security** and **Web3 protocol in
 |---------------------|-------------------------------------------------------|
 | **Web3 Security** | Solidity, Foundry (Forge/Cast), OpenZeppelin, Chainlink VRF |
 | **Offensive Cyber** | Web App Pentesting, OSINT, Network Exploitation, Burp Suite |
-| **Development** | Rust (Solana), JavaScript, Linux Systems, Bash        |
+| **Development** | JavaScript, Linux Systems, Bash        |
 | **Certifications** | Currently pursuing CBBH (Certified Bug Bounty Hunter)  |
 
 ---
