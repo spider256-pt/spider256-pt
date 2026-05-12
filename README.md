@@ -36,7 +36,7 @@ I bridge the gap between **Web2 infrastructure security** and **Web3 protocol in
 ## 🌱 Currently Leveling Up
 - **Advanced Foundry:** Mastering invariant testing and mainnet forking.
 - **Protocol Auditing:** Actively participating in CTF challenges and studying top-tier audit reports.
-- **Solana/Rust:** Expanding my security reach to the Sealevel runtime.
+
 
 ---
 
