@@ -12,15 +12,6 @@ I bridge the gap between **Web2 infrastructure security** and **Web3 protocol in
 | **Web3 Security** | Solidity, Foundry (Forge/Cast), OpenZeppelin, Chainlink VRF |
 | **Offensive Cyber** | Web App Pentesting, OSINT, Network Exploitation, Burp Suite |
 | **Development** | JavaScript, Linux Systems, Bash        |
-| **Certifications** | Currently pursuing CBBH (Certified Bug Bounty Hunter)  |
-
----
-
-## 🔍 What I’m Building & Auditing
-
-- **[Raffle/Lottery Protocol](https://github.com/spider256-pt/foundry-smart-contract-lottery-cu):** A decentralized, automated lottery system using Chainlink VRF for provable randomness and Keepers for automation.
-- **Vulnerability Research:** Deep-diving into EVM-specific attack vectors like Reentrancy, Logic errors, and `tx.origin` phishing.
-- **DeFi Tooling:** Leveraging Foundry for advanced stateful fuzzing and invariant testing.
 
 ---
 
